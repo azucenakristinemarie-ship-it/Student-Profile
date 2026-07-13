@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+	<path d="M0 0h24v24H0z" fill="none" />
+	<g fill="none" stroke="currentColor" stroke-dasharray="28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+		<path d="M4 21v-1c0 -3.31 2.69 -6 6 -6h4c3.31 0 6 2.69 6 6v1">
+			<animate fill="freeze" attributeName="stroke-dashoffset" dur="0.4s" values="28;0" />
+		</path>
+		<path stroke-dashoffset="28" d="M12 11c-2.21 0 -4 -1.79 -4 -4c0 -2.21 1.79 -4 4 -4c2.21 0 4 1.79 4 4c0 2.21 -1.79 4 -4 4Z">
+			<animate fill="freeze" attributeName="stroke-dashoffset" begin="0.4s" dur="0.4s" to="0" />
+		</path>
+	</g>
+</svg>
+ Student Portal</div>
+
+    <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+    <button class="nav-btn" data-page="profile">Profile</button>
+    <button class="nav-btn" data-page="education">Education</button>
+    <button class="nav-btn" data-page="skills">Skills</button>
+    <button class="nav-btn" data-page="projects">Projects</button>
+    <button class="nav-btn" data-page="certificates">Certificates</button>
+    <button class="nav-btn" data-page="gallery">Gallery</button>
+    <button class="nav-btn" data-page="resume">Resume</button>
+    <button class="nav-btn" data-page="contact">Contact</button>
+
+    
+
+</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        
+        <div class="page-header">
+
+    <div class="page-header-text">
+        
+        <h1 id="pageTitle">Dashboard</h1>
+
+    </div>
+
+    </div>
+
+</div>
+      </div>
+
+      <div class="user-box">
+        <img src="kristine.png.jpg" alt="Profile photo" class="avatar-small">
+        <div>
+          <strong>Kristine Marie O. Azucena</strong>
+          <span>BSIT - 1C</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="page active" id="dashboard">
+      <div class="dashboard-intro">
+  <div class="intro-card welcome-intro">
+    
+    <h2>Welcome to My Student Profile!</h2>
+    <p>
+      Hi! I'm Kristine Marie O. Azucena. Welcome to my Student Profile, 
+      a digital portfolio that showcases my personal information, academic background, skills,
+      projects, certificates, gallery, resume, and contact details. A reflection of my educational journey, achievements, and continuous growth as a student and aspiring professional.
+    </p>
+  </div>
+
+  <div class="intro-card motto-intro">
+    
+    <h2>“To live for the hope of it all.”
+</h2>
+    <p>
+- august by Taylor Swift• 2:01 ☁️
+    </p>
+  </div>
+</div>
+      <div class="profile-card">
+       <img src="kristine.png.jpg" alt="Profile photo" class="avatar">
+
+        <div>
+          <h2>Kristine Marie O. Azucena</h2>
+          <h3>BS Information Technology</h3>
+          <p>azucenakristinemarie@gmail.com</p>
+          <p> 0955 881 6171</p>
+          <p> Bislig City, Surigao del Sur</p>
+        </div>
+
+        <div class="student-info">
+          <p><span>Student ID</span><b>2540084</b></p>
+          <p><span>Program</span><b>BS Information Technology</b></p>
+          <p><span>Year Level</span><b>1st Year</b></p>
+          <p><span>Section</span><b>BSIT - 1C</b></p>
+          <p><span>Status</span><b class="status">Enrolled</b></p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Academic Subjects</h2>
+          <table>
+            <tr><th>Code</th><th>Subject</th><th>Units</th></tr>
+            <tr><td>GEC 135</td><td>Ethics</td><td>3</td></tr>
+            <tr><td>IT 115</td><td>Discrete Mathematics</td><td>3</td></tr>
+            <tr><td>IT 116</td><td>Object Oriented Programming</td><td>2</td></tr>
+            <tr><td>IT 117</td><td>Platform Technologies</td><td>2</td></tr>
+          </table>
+        </div>
+
+        
+
+        <div class="card">
+          <h2>Recent Activities</h2>
+          <ul class="activity">
+            <li>Submitted Web Development Project</li>
+            <li>Joined IT Seminar 2026</li>
+            <li>Earned Dean's Lister Award</li>
+            <li>Uploaded Requirements</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="profile">
+  <div class="profile-page-layout">
+    <div class="profile-hero-card">
+      <div class="profile-photo-frame">
+        <img src="kristine.png.jpg" alt="Profile photo" class="profile-page-photo">
+      </div>
+
+      <div class="profile-hero-info">
+        <p class="mini-label">Student Profile</p>
+        <h2>Kristine Marie O. Azucena</h2>
+        <h3>BS Information Technology</h3>
+
+        <div class="profile-tags">
+          <span>BSIT - 1C</span>
+          <span>1st Year</span>
+          <span>Enrolled</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-info-grid">
+      <div class="card playful-card about-card">
+        <h2>About Me</h2>
+        <p>
+          I am an Information Technology student who enjoys designing websites,
+          learning programming, and creating useful digital systems. I like
+          exploring creative layouts and turning simple ideas into functional
+          projects.
+        </p>
+      </div>
+
+      <div class="card playful-card">
+        <h2>Personal Details</h2>
+        <div class="detail-list">
+          <p><span>Full Name</span><b>Kristine Marie O. Azucena</b></p>
+          <p><span>Course</span><b>BS Information Technology</b></p>
+          <p><span>Year & Section</span><b>1st Year - BSIT 1C</b></p>
+          <p><span>Email</span><b>azucenakristinemarie@gmail.com</b></p>
+          <p><span>Phone</span><b>0955 881 6171</b></p>
+          <p><span>Address</span><b>Bislig City, Surigao del Sur</b></p>
+        </div>
+      </div>
+
+      <div class="card playful-card goal-card">
+        <h2>Career Goals</h2>
+        <p>
+          My goal is to become a skilled web developer who can build clean,
+          helpful, and user-friendly systems for students, schools, and local
+          communities.
+        </p>
+      </div>
+
+      <div class="card playful-card">
+        <h2>Things I Enjoy</h2>
+        <div class="fun-chips">
+          <span>Website Design</span>
+          <span>Coding</span>
+          <span>Creative Layouts</span>
+          <span>Problem Solving</span>
+          <span>Learning Tech</span>
+          <span>Team Projects</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="page" id="education">
+  <div class="education-layout">
+    <div class="education-hero card">
+      <div>
+        <p class="mini-label">Academic Journey</p>
+        <h2>Educational Background</h2>
+        <p>
+          A quick look at my learning journey from elementary school up to my
+          current college program.
+        </p>
+      </div>
+
+      <div class="education-badge">🎓</div>
+    </div>
+
+    <div class="education-timeline">
+      <div class="edu-card elementary">
+        <div class="edu-icon">📚</div>
+        <small>2012 - 2019</small>
+        <h3>Elementary</h3>
+        <p>BCD SPED Center</p>
+      </div>
+
+      <div class="edu-card highschool">
+        <div class="edu-icon">🏫</div>
+        <small>2019 - 2023</small>
+        <h3>Junior High School</h3>
+        <p>Tabon Maximino Estrella National Highschool</p>
+      </div>
+
+      <div class="edu-card senior">
+        <div class="edu-icon">🧪</div>
+        <small>2023 - 2025</small>
+        <h3>Senior High School</h3>
+        <h2>Science, Technology, Engineering, and Mathematics (STEM)</h2>
+        <p>Tabon Maximino Estrella National Highschool</p>
+      </div>
+
+      <div class="edu-card college">
+        <div class="edu-icon">💻</div>
+        <small>Current</small>
+        <h3>College</h3>
+        <h2>BS Information Technology</h2>
+        <p>De La Salle John Bosco College</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="page" id="skills">
+  <div class="skills-layout">
+    <div class="skills-hero card">
+      <div>
+        <p class="mini-label">Skill Set</p>
+        <h2>What I Can Do</h2>
+        <p>
+          These are the technical, creative, and personal skills I continue to
+          develop as an Information Technology student.
+        </p>
+      </div>
+
+      <div class="skills-badge">✨</div>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-category card">
+        <div class="skill-category-head">
+          <span>💻</span>
+          <h3>Technical Skills</h3>
+        </div>
+
+        <div class="skill-meter">
+          <label>HTML </label>
+          <div class="bar"><span style="width: 90%;"></span></div>
+        </div>
+
+        <div class="skill-meter">
+          <label>CSS </label>
+          <div class="bar"><span style="width: 85%;"></span></div>
+        </div>
+
+        <div class="skill-meter">
+          <label>JavaScript </label>
+          <div class="bar"><span style="width: 75%;"></span></div>
+        </div>
+
+        <div class="skill-meter">
+          <label>Java </label>
+          <div class="bar"><span style="width: 70%;"></span></div>
+        </div>
+      </div>
+
+      <div class="skill-category card">
+        <div class="skill-category-head">
+          <span>🎨</span>
+          <h3>Tools and Applications</h3>
+        </div>
+
+        <div class="skill-pills">
+          <span>VS Code</span>
+          <span>Canva</span>
+          <span>Microsoft Word</span>
+          <span>PowerPoint</span>
+          <span>Google Docs</span>
+          <span>GitHub</span>
+        </div>
+      </div>
+
+      <div class="skill-category card wide-skill">
+        <div class="skill-category-head">
+          <span>🤝</span>
+          <h3>Soft Skills</h3>
+        </div>
+
+        <div class="soft-skill-grid">
+          <div>
+            <b>Communication</b>
+            <p>Sharing ideas clearly during class activities and group work.</p>
+          </div>
+
+          <div>
+            <b>Teamwork</b>
+            <p>Working with classmates to finish tasks and projects.</p>
+          </div>
+
+          <div>
+            <b>Time Management</b>
+            <p>Balancing school requirements, deadlines, and personal study.</p>
+          </div>
+
+          <div>
+            <b>Creativity</b>
+            <p>Designing layouts that are clean, colorful, and easy to use.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="page" id="projects">
+  <div class="projects-layout">
+    <div class="projects-hero card">
+      <div>
+        <p class="mini-label">Creative Works</p>
+        <h2>My Projects</h2>
+        <p>
+          These are the projects I created and practiced while learning web
+          design, programming, and simple system development.
+        </p>
+      </div>
+
+      <div class="projects-badge">💻</div>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card project-blue">
+        <div class="project-image">
+          <span>Student Dashboard Preview</span>
+        </div>
+
+        <div class="project-content">
+          <div class="project-top">
+            <p class="project-status completed">Completed</p>
+          </div>
+
+          <h3>Student Profile System</h3>
+
+          <div class="project-detail">
+            <b>Description</b>
+            <p>
+              A personal student dashboard website that displays profile
+              information, education, skills, projects, certificates, gallery,
+              resume, and contact details.
+            </p>
+          </div>
+
+          <div class="project-detail">
+            <b>Technologies Used</b>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card project-pink">
+        <div class="project-image">
+          <span>Portfolio Website Preview</span>
+        </div>
+
+        <div class="project-content">
+          <div class="project-top">
+            <p class="project-status completed">Completed</p>
+          </div>
+
+          <h3>Portfolio Website</h3>
+
+          <div class="project-detail">
+            <b>Description</b>
+            <p>
+              A simple portfolio website layout for school activities, personal
+              information, creative outputs, and student achievements.
+            </p>
+          </div>
+
+          <div class="project-detail">
+            <b>Technologies Used</b>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card project-green">
+        <div class="project-image">
+          <span>Event Management System</span>
+        </div>
+
+        <div class="project-content">
+          <div class="project-top">
+            <p class="project-status progress">In Progress</p>
+          </div>
+
+          <h3>Event Management System</h3>
+
+          <div class="project-detail">
+            <b>Description</b>
+            <p>
+              A basic system concept for tracking events, attendees, and
+              scheduling information.
+            </p>
+          </div>
+
+          <div class="project-detail">
+            <b>Technologies Used</b>
+            <div class="project-tags">
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>Records</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="page" id="certificates">
+  <div class="certificates-layout">
+    <div class="certificates-hero card">
+      <div>
+        <p class="mini-label">Milestones</p>
+        <h2>Certificates and Achievements</h2>
+        <p>
+          These are the certificates, seminars, workshops, and academic
+          achievements I earned during my learning journey.
+        </p>
+      </div>
+
+      <div class="certificates-badge">🏆</div>
+    </div>
+
+    <div class="certificates-grid">
+      <div class="certificate-card certificate-blue">
+        <div class="certificate-icon">📜</div>
+        <p class="certificate-type">Certificate</p>
+        <h3>Web Development Basics Certificate</h3>
+        <p>
+          Awarded for completing basic lessons in HTML, CSS, and website
+          structure.
+        </p>
+      </div>
+
+      <div class="certificate-card certificate-green">
+        <div class="certificate-icon">💻</div>
+        <p class="certificate-type">Seminar</p>
+        <h3>IT Seminar 2026</h3>
+        <p>
+          Participated in an Information Technology seminar focused on current
+          trends and digital skills.
+        </p>
+      </div>
+
+      <div class="certificate-card certificate-yellow">
+        <div class="certificate-icon">⭐</div>
+        <p class="certificate-type">Academic Award</p>
+        <h3>Dean's Lister Award</h3>
+        <p>
+          Recognized for achieving excellent academic performance during the
+          semester.
+        </p>
+      </div>
+
+      <div class="certificate-card certificate-pink">
+        <div class="certificate-icon">🛡️</div>
+        <p class="certificate-type">Workshop</p>
+        <h3>Cybersecurity Awareness Workshop</h3>
+        <p>
+          Completed a workshop about online safety, privacy, and responsible
+          digital behavior.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="page" id="gallery">
+
+<div class="gallery-header card">
+    <p class="mini-label">Student Memories</p>
+    <h2>My Gallery</h2>
+    <p>
+        A collection of my school activities, projects, seminars,
+        and memorable experiences throughout my academic journey.
+    </p>
+</div>
+
+<div class="photo-gallery">
+
+    <div class="photo-card">
+    <img src="P1.jfif" alt="School Activity"
+         onclick="openImage(this.src)">
+    <div class="photo-info">
+        <h3>School Activity</h3>
+        <p>Thematic Culminating Activity</p>
+    </div>
+</div>
+
+    <div class="photo-card">
+        <img src="P2.jfif" alt="Institutional Clean-up Drive" onclick="openImage(this.src)">
+        <div class="photo-info">
+            <h3>Institutional Clean-up Drive</h3>
+            <p>Community Involvemnt</p>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="P3.jpeg" alt="Presentation" onclick="openImage(this.src)">
+        <div class="photo-info">
+            <h3>Presentation</h3>
+            <p>Project Defense</p>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="P4.jpeg" alt="Group Project" onclick="openImage(this.src)">
+        <div class="photo-info">
+            <h3>Group Project</h3>
+            <p>System Development</p>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="P5.jpeg" alt="Dean's Lister" onclick="openImage(this.src)">
+        <div class="photo-info">
+            <h3>Dean's Lister</h3>
+            <p>Academic Achievement</p>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <img src="P6.jpeg" alt="School Activity" onclick="openImage(this.src)">
+        <div class="photo-info">
+            <h3>School Activity</h3>
+            <p>Thematic Culminating Activity</p>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+    <section class="page" id="resume">
+  <div class="resume-card">
+    <h2>Resume / Curriculum Vitae</h2>
+    <p>Click the button below to download my resume.</p>
+
+    <a
+      class="download-btn"
+      href="AZUCENA-RESUME (8).pdf"
+      download="AZUCENA-RESUME (8).pdf"
+    >
+      Download Resume PDF
+    </a>
+
+    </p>
+  </div>
+</section>
+
+    <section class="page" id="contact">
+    <div class="grid">
+        <div class="card">
+            <h2>Contact Me</h2>
+
+            <p> Email: azucenakristinemarie@gmail.com</p>
+            <p> Mobile: 0955 881 6171</p>
+            <p> Facebook:
+                <a href="https://www.facebook.com/mariekristineortega" target="_blank">
+                    facebook.com/mariekristineortega
+                </a>
+            </p>
+
+            <p> LinkedIn:
+                <a href="https://linkedin.com/in/chinramen" target="_blank">
+                    linkedin.com/in/chinramen
+                </a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+                <input type="text" placeholder="Your name" required>
+                <input type="email" placeholder="Your email" required>
+                <textarea placeholder="Your message" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+                <p id="formMessage"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="contact-footer">
+
+        <div class="footer-social">
+            <h3>Connect with Me</h3>
+
+            <a href="https://facebook.com/mariekristineortega" target="_blank">Facebook</a>
+
+            <a href="https://linkedin.com/in/chinramen" target="_blank">LinkedIn</a>
+
+            <a href="mailto:azucenakristinemarie@gmail.com">Email</a>
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="copyrightYear"></span>
+                Kristine Marie O. Azucena.
+                All Rights Reserved.
+            </p>
+
+            <p>
+                Last Updated: July 2026
+                <span id="lastUpdated"></span>
+            </p>
+
+        </div>
+
+    </footer>
+
+</section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
